@@ -1,0 +1,180 @@
+{
+  "bestSellers": [
+    { "name": "Almond Coffee Bun", "category": "Fresh Hot Buns", "price": 80 },
+    { "name": "Korean Bun", "category": "Fresh Hot Buns", "price": 60 },
+    { "name": "Chicken Tikka Bun", "category": "Add Your Own", "price": 95 },
+    { "name": "Butter Chicken Pav", "category": "Fresh Hot Buns", "price": 100 },
+    { "name": "Cold Coffee", "category": "Beverages", "price": 120 },
+    { "name": "Bun Basket Combo", "category": "Bunboy Combos", "price": 299 }
+  ],
+  "combos": [
+    { "name": "The Original", "price": 199, "items": ["Almond Coffee Bun", "BB Tea"] },
+    { "name": "Hot Night", "price": 250, "items": ["Cheese n Garlic Bun", "Coffee"] },
+    { "name": "Chicken Zinger Combo", "price": 249, "items": ["Chicken Zinger", "Fries", "Drink"] },
+    { "name": "Hot Dog Combo", "price": 249, "items": ["Hot Dog", "Fries", "Drink"] },
+    { "name": "Kids Combo", "price": 195, "items": ["Mini Bun", "Fries", "Drink"] }
+  ],
+  "categories": [
+    {
+      "name": "Fresh Hot Buns",
+      "icon": "🥐",
+      "items": [
+        { "name": "Almond Coffee Bun", "price": 80 },
+        { "name": "Cream Bun", "price": 250 },
+        { "name": "Butter Bun", "price": 40 },
+        { "name": "Korean Bun", "price": 60 },
+        { "name": "Jamaican Bun", "price": 50 },
+        { "name": "Nutella Bombocini", "price": 75 },
+        { "name": "Hazelnut Bombocini", "price": 75 },
+        { "name": "Caramel Bombocini", "price": 75 },
+        { "name": "Blueberry Bombocini", "price": 75 },
+        { "name": "Strawberry Bombocini", "price": 75 },
+        { "name": "Jam Bombocini", "price": 65 },
+        { "name": "Milk Bombocini", "price": 65 },
+        { "name": "Chocolate Bun", "price": 35 },
+        { "name": "Cheese Bun", "price": 40 },
+        { "name": "Cheese Garlic Bun", "price": 85 },
+        { "name": "Butter Bun (Ice Cream Bun)", "price": 60 },
+        { "name": "Hot Dog", "price": 100 },
+        { "name": "Butter Chicken Pav", "price": 100 },
+        { "name": "Butter Mushroom Pav", "price": 80 }
+      ]
+    },
+    {
+      "name": "Add Your Own Topping & Filling",
+      "icon": "🎨",
+      "items": [
+        { "name": "Chicken Tikka Bun", "price": 95 },
+        { "name": "Cheese Bun", "price": 80 },
+        { "name": "Cheese n Garlic Bun", "price": 80 },
+        { "name": "Butter n Garlic Bun", "price": 80 },
+        { "name": "Butter Chicken N Pav", "price": 95 },
+        { "name": "Hot Dog (Ice Cream Bun)", "price": 95 },
+        { "name": "Butter Chicken Pav", "price": 100 },
+        { "name": "Butter Mushroom Pav", "price": 90 }
+      ]
+    },
+    {
+      "name": "Bunboy Combos",
+      "icon": "🍽️",
+      "items": [
+        { "name": "The Original", "price": 199 },
+        { "name": "Hot Night", "price": 250 },
+        { "name": "Chicken Zinger Combo", "price": 249 },
+        { "name": "Hot Dog Combo", "price": 249 },
+        { "name": "Kids Combo", "price": 195 }
+      ]
+    },
+    {
+      "name": "Burgers",
+      "icon": "🍔",
+      "items": [
+        { "name": "Supreme Veg Burger", "price": 85 },
+        { "name": "Zinger Supreme Burger", "price": 165 },
+        { "name": "Beef & Chicken Burger", "price": 95 },
+        { "name": "Classic Beef Burger", "price": 180 }
+      ]
+    },
+    {
+      "name": "Fries / Potatoes",
+      "icon": "🍟",
+      "items": [
+        { "name": "French Fries", "price": 80 },
+        { "name": "Peri Peri Fries", "price": 60 },
+        { "name": "Loaded Fries (Veg)", "price": 160 },
+        { "name": "Loaded Fries (Chicken)", "price": 220 },
+        { "name": "Fried Onion Rings", "price": 60 }
+      ]
+    },
+    {
+      "name": "Sandwiches",
+      "icon": "🥪",
+      "items": [
+        { "name": "Mumbai Veg Sandwich", "price": 95 },
+        { "name": "Egg N Cheese Sandwich", "price": 120 },
+        { "name": "Chicken Tikka Sandwich", "price": 180 },
+        { "name": "Pulled Chicken Mayo Sandwich", "price": 190 },
+        { "name": "Classic Chicken Club", "price": 220 },
+        { "name": "Chicken Zinger Club", "price": 200 },
+        { "name": "Veg Club Sandwich", "price": 160 },
+        { "name": "RB Hotdog", "price": 170 }
+      ]
+    },
+    {
+      "name": "Bubble Tea",
+      "icon": "🧋",
+      "items": [
+        { "name": "Blueberry Smoothie", "price": 150 },
+        { "name": "Strawberry Smoothie", "price": 150 },
+        { "name": "Mango Smoothie", "price": 150 },
+        { "name": "Tea Formation", "price": 150 },
+        { "name": "Mango Shake", "price": 150 }
+      ]
+    },
+    {
+      "name": "Milk Shakes",
+      "icon": "🥤",
+      "items": [
+        { "name": "Strawberry Shake", "price": 120 },
+        { "name": "Chocolate Shake", "price": 120 },
+        { "name": "Vanilla Shake", "price": 140 },
+        { "name": "Fruit Punch Shake", "price": 140 },
+        { "name": "Caramel Apple", "price": 140 },
+        { "name": "Caramel Shake", "price": 160 },
+        { "name": "Mango Shake", "price": 160 }
+      ]
+    },
+    {
+      "name": "Mojitos",
+      "icon": "🍃",
+      "items": [
+        { "name": "Virgin Strawberry", "price": 200 },
+        { "name": "Virgin Blueberry", "price": 200 },
+        { "name": "Virgin Mango", "price": 200 },
+        { "name": "Green Apple", "price": 200 },
+        { "name": "Passion Fruit", "price": 200 }
+      ]
+    },
+    {
+      "name": "Hot Tea & Coffee",
+      "icon": "☕",
+      "items": [
+        { "name": "BB Tea", "price": 40 },
+        { "name": "Katak Tea", "price": 30 },
+        { "name": "Normal Tea", "price": 20 },
+        { "name": "Black Tea", "price": 20 },
+        { "name": "Green Tea", "price": 40 },
+        { "name": "BB Filter Coffee", "price": 40 }
+      ]
+    },
+    {
+      "name": "Cold Beverages",
+      "icon": "🧊",
+      "items": [
+        { "name": "Ice Lemon Tea", "price": 90 },
+        { "name": "Peach Ice Tea", "price": 90 },
+        { "name": "Cold Coffee", "price": 120 }
+      ]
+    },
+    {
+      "name": "Coffee Frappe",
+      "icon": "🍦",
+      "items": [
+        { "name": "Caramel Frappe", "price": 145 },
+        { "name": "Chocolate Frappe", "price": 145 },
+        { "name": "Hazelnut Frappe", "price": 165 }
+      ]
+    },
+    {
+      "name": "Dessert",
+      "icon": "🍰",
+      "items": [
+        { "name": "Walnut Brownie", "price": 80 },
+        { "name": "Brownie with Ice Cream", "price": 145 },
+        { "name": "Choco Brownie Fudge Sundae", "price": 160 },
+        { "name": "Choco Brownie Sundae", "price": 150 },
+        { "name": "Choco Lava with Ice Cream", "price": 130 }
+      ]
+    }
+  ]
+}

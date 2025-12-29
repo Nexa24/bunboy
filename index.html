@@ -1,0 +1,244 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Bun Boy — Bakery · Café · Quick Bites</title>
+  <meta name="description" content="At Bun Boy, we're dedicated to serving high-quality, freshly baked buns & treats. From soft Korean-style buns to specialty tea and coffee, Bun Boy is a cozy hangout spot for everyone. Every bun is a warm hug." />
+  <meta name="theme-color" content="#ff9c1a" />
+  <meta name="format-detection" content="telephone=no" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Bun Boy — Bakery · Café · Quick Bites" />
+  <meta property="og:description" content="Every Bun Is  A Warm Hug. Korean buns • Bubble tea • Fries • Late-night café" />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="en_IN" />
+  <meta property="og:image" content="assets/og-image.jpg" />
+  <meta property="og:site_name" content="Bun Boy" />
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Bun Boy — Bakery · Café · Quick Bites" />
+  <meta name="twitter:description" content="Every Bun Is A Warm Hug. Korean buns • Bubble tea • Fries • Late-night café" />
+
+  <link rel="icon" href="assets/logo-icon.png" type="image/png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cherry+Bomb+One&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+
+  <!-- JSON-LD: LocalBusiness -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Bakery",
+    "name": "Bun Boy",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Alhind Builders, Near Medical College Road, Kovoor",
+      "addressLocality": "Kozhikode",
+      "addressRegion": "Kerala",
+      "postalCode": "673008",
+      "addressCountry": "IN"
+    },
+    "telephone": "+91 75939 19000",
+    "priceRange": "₹1–200",
+    "aggregateRating": {
+      "@type": "AggregateRating",
+      "ratingValue": "4.1",
+      "reviewCount": "396"
+    },
+    "openingHours": "Open daily · Closes at 02:00 AM",
+    "servesCuisine": ["Bakery", "Cafe", "Quick Bites"],
+    "url": "",
+    "image": ["assets/og-image.jpg"]
+  }
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Bun Boy Home">
+      <img src="assets/logo-main.png" alt="Bun Boy" class="logo" />
+    </a>
+    <nav class="site-nav" aria-label="Primary">
+      <select id="locationSelect" aria-label="Select Location">
+        <option value="kovoor">Kovoor</option>
+        <option value="ashokapuram">Ashokapuram</option>
+        <option value="mananchira">Mananchira</option>
+      </select>
+      <a href="#menu">Menu</a>
+      <a href="#combos">Combos</a>
+      <a href="#location">Location</a>
+      <a class="btn btn-dark" id="callBtn" href="tel:+917593919000">Call</a>
+    </nav>
+  </header>
+
+  <!-- Sticky Mobile CTA Bar -->
+  <div class="cta-bar">
+    <a class="cta" id="directionsBtn" href="#" target="_blank" rel="noopener" aria-label="Get Directions">
+      <img src="assets/icons/map.svg" alt="Directions" />
+      <span>Directions</span>
+    </a>
+    <a class="cta" id="callBtnMobile" href="tel:+917593919000" aria-label="Call Now">
+      <img src="assets/icons/phone.svg" alt="Call" />
+      <span>Call</span>
+    </a>
+    <a class="cta" href="https://wa.me/917593919000?text=Hi%20Bun%20Boy!%20I%20want%20to%20order%20buns" target="_blank" rel="noopener" aria-label="WhatsApp">
+      <img src="assets/icons/whatsapp.svg" alt="WhatsApp" />
+      <span>WhatsApp</span>
+    </a>
+    <button class="cta" id="orderOnlineBtn" aria-expanded="false" aria-controls="orderDrawer">
+      <img src="assets/icons/order.svg" alt="Order Online" />
+      <span>Order</span>
+    </button>
+  </div>
+
+  <main id="home">
+    <!-- Hero -->
+    <section class="hero" aria-label="Intro">
+      <div class="hero-content">
+        <h1>Every Bun Is A Warm Hug.</h1>
+        <p class="sub">Korean buns • Bubble tea • Fries • Late-night café</p>
+        <div class="hero-ctas">
+          <a class="btn btn-primary" id="directionsHeroBtn" href="#" target="_blank" rel="noopener">Get Directions</a>
+          <a class="btn btn-outline" id="callHeroBtn" href="tel:+917593919000">Call Now</a>
+          <button class="btn btn-dark" id="orderOnlineBtnHero">Order Online</button>
+        </div>
+      </div>
+      <div class="hero-bg" role="img" aria-label="Warm buns and café drinks"></div>
+    </section>
+
+    <!-- About -->
+    <section class="about" id="about" aria-label="About Bun Boy">
+      <div class="about-copy">
+        <div class="icons8-bun" aria-hidden="true"></div>
+        <h2>About Bun Boy</h2>
+        <p class="lead">At Bun Boy, we serve high-quality, freshly baked Korean-style buns, bubble teas, fries, and quick bites. Cozy, youthful, late-night friendly.</p>
+        <ul class="about-points">
+          <li>Fresh hot buns with custom fillings</li>
+          <li>Budget combos and late-night café vibes</li>
+          <li>Multiple locations across Kozhikode</li>
+        </ul>
+        <div class="about-ctas">
+          <a class="btn btn-primary" href="#menu">Browse Menu</a>
+          <a class="btn btn-outline" href="#combos">View Combos</a>
+        </div>
+      </div>
+      <div class="about-float" aria-hidden="true"></div>
+    </section>
+
+    <!-- Why Bun Boy -->
+    <section class="why" aria-label="Why Bun Boy">
+      <h2>Why Bun Boy</h2>
+      <div class="grid">
+        <div class="card">Freshly baked buns</div>
+        <div class="card">Custom toppings & fillings</div>
+        <div class="card">Budget-friendly combos</div>
+        <div class="card">Fast service</div>
+        <div class="card">Open till 2 AM</div>
+        <div class="card">Youth hangout café</div>
+      </div>
+    </section>
+
+    <!-- Best Sellers -->
+    <section class="best" aria-label="Best Sellers">
+      <h2>Best Sellers</h2>
+      <div class="cards" id="bestSellers"></div>
+      <p class="note">Add prices for best-sellers to boost conversions.</p>
+    </section>
+
+    <!-- Menu -->
+    <section class="menu" id="menu" aria-label="Menu">
+      <h2>Menu</h2>
+      <p class="note">Prices are shown per item. Categories are collapsible.</p>
+      <div class="menu-tabs" role="tablist" aria-label="Menu Categories" id="menuTabs"></div>
+      <div class="menu-panels" id="menuPanels"></div>
+    </section>
+
+    <!-- Combos -->
+    <section class="combos" id="combos" aria-label="Combos">
+      <h2>Combos</h2>
+      <div class="cards" id="comboCards"></div>
+    </section>
+
+    <!-- Reviews & Social Proof -->
+    <section class="reviews" aria-label="Reviews">
+      <div class="rating-badge">4.1 <span>(396 reviews)</span></div>
+      <div class="quotes">
+        <blockquote>“People typically spend 25 minutes here.”</blockquote>
+        <blockquote>“Trending café in Kozhikode.”</blockquote>
+        <blockquote>“Softest buns, late-night lifesaver.”</blockquote>
+      </div>
+      <a class="btn btn-outline" href="https://www.google.com/maps?q=Alhind%20Builders%20Near%20Medical%20College%20Road%20Kovoor%20Kozhikode%20673008" target="_blank" rel="noopener">See more on Google</a>
+    </section>
+
+    <!-- Gallery -->
+    <section class="gallery" aria-label="Gallery">
+      <h2>Gallery</h2>
+      <div class="grid">
+        <div class="photo ph">Upload real food photo</div>
+        <div class="photo ph">Café ambience</div>
+        <div class="photo ph">Buns close-up</div>
+        <div class="photo ph">Fries & drinks</div>
+      </div>
+      <p class="note">No stock photos. Use real shots only.</p>
+    </section>
+
+    <!-- Location & Contact -->
+    <section class="location" id="location" aria-label="Location & Contact">
+      <h2>Location & Contact</h2>
+      <div class="info">
+        <p><strong>Location:</strong> <span id="locationName">Kovoor</span></p>
+        <p><strong>Address:</strong> <span id="locationAddress">Alhind Builders, Near Medical College Road, Kovoor, Kozhikode, Kerala – 673008</span></p>
+        <p><strong>Hours:</strong> Open daily · Closes at 2:00 AM</p>
+        <p><strong>Phone:</strong> <a id="locationPhone" href="tel:+917593919000">+91 75939 19000</a></p>
+        <div class="actions">
+          <a class="btn btn-primary" id="directionsLocationBtn" href="#" target="_blank" rel="noopener">Get Directions</a>
+          <a class="btn btn-outline" href="https://wa.me/917593919000?text=Hi%20Bun%20Boy!%20I%20want%20to%20order%20buns" target="_blank" rel="noopener">WhatsApp</a>
+          <a class="btn btn-dark" href="tel:+917593919000">Call</a>
+        </div>
+      </div>
+      <div class="map">
+        <iframe id="locationMap" title="Bun Boy Location" loading="lazy" style="border:0" allowfullscreen src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3912.0!2d75.80!3d11.25!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3ba65!5e0!3m2!1sen!2sin!4v1"></iframe>
+      </div>
+    </section>
+
+    <!-- Order Drawer -->
+    <aside class="drawer" id="orderDrawer" aria-hidden="true" aria-label="Order Online">
+      <div class="drawer-content">
+        <h3>Order Online</h3>
+        <p>Select a partner:</p>
+        <div class="partners">
+          <a class="partner" id="swiggyLink" href="#" aria-disabled="true">Swiggy</a>
+          <a class="partner" id="zomatoLink" href="#" aria-disabled="true">Zomato</a>
+        </div>
+        <button class="btn btn-outline" id="closeDrawer">Close</button>
+      </div>
+    </aside>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-top">
+      <p>“At Bun Boy, we're dedicated to serving high-quality, freshly baked buns & treats. From soft Korean-style buns to specialty tea and coffee, Bun Boy is a cozy hangout spot for everyone. Every bun is a warm hug.”</p>
+    </div>
+    <div class="footer-grid">
+      <div>
+        <strong>Bun Boy</strong>
+        <p>Alhind Builders, Near Medical College Road, Kovoor,<br />Kozhikode, Kerala – 673008</p>
+        <p>Phone: <a href="tel:+917593919000">+91 75939 19000</a></p>
+        <p>Open till 2 AM</p>
+      </div>
+      <div>
+        <p>
+          <a class="social" href="#" aria-label="Instagram"><img src="assets/icons/instagram.svg" alt="Instagram" /> Instagram</a>
+        </p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>Made with love in Kozhikode</p>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>

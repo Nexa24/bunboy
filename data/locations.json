@@ -1,0 +1,28 @@
+{
+  "locations": [
+    {
+      "id": "kovoor",
+      "name": "Kovoor",
+      "address": "Alhind Builders, Near Medical College Road, Kovoor, Kozhikode, Kerala 673008",
+      "phone": "+91 75939 19000",
+      "mapLink": "https://share.google/3Fq383n9AHTdBMWRX",
+      "coordinates": "11.2558°N, 75.8039°E"
+    },
+    {
+      "id": "ashokapuram",
+      "name": "Ashokapuram",
+      "address": "Balan K Nair Rd, Ashokapuram, Kozhikode, Kerala 673006",
+      "phone": "+91 75939 19000",
+      "mapLink": "https://share.google/DDNDTBcMEPy9heams",
+      "coordinates": "11.2533°N, 75.8120°E"
+    },
+    {
+      "id": "mananchira",
+      "name": "Mananchira",
+      "address": "Beach Rd, Opp. Municipal Corporation, Mananchira, Kozhikode, Kerala 673032",
+      "phone": "+91 75939 19000",
+      "mapLink": "https://share.google/FmvmVbHxUbmD4enp4",
+      "coordinates": "11.2580°N, 75.7760°E"
+    }
+  ]
+}
